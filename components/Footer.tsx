@@ -146,7 +146,7 @@ export default function Footer() {
 
   return (
     <footer className="relative z-20 border-t border-slate-800 bg-slate-950/90">
-      <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-2.5 px-4 py-5 text-sm text-slate-500 sm:flex-row sm:gap-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-2.5 text-sm text-slate-500 sm:flex-row sm:gap-3 sm:px-6 lg:px-8">
         <span>Made by</span>
 
         <div className="relative" ref={ref}>
@@ -216,6 +216,14 @@ export default function Footer() {
             </div>
           )}
         </div>
+
+        <nav className="flex gap-4 sm:ml-4">
+          {["About", "Privacy", "Terms"].map((label) => (
+            <a key={label} href={`/${label.toLowerCase()}`} className="hover:text-white">
+              {label}
+            </a>
+          ))}
+        </nav>
       </div>
     </footer>
   );

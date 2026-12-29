@@ -386,7 +386,7 @@ async function ProfileCard() {
         </p>
         <Link
           href="/login"
-          className="mt-4 inline-flex rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-500 hover:shadow-lg hover:shadow-blue-950/40 active:translate-y-0 active:scale-95 motion-reduce:transform-none"
+          className="mt-4 inline-flex rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-indigo-500 hover:shadow-lg hover:shadow-blue-950/40 active:translate-y-0 active:scale-95 motion-reduce:transform-none"
         >
           Sign in
         </Link>
