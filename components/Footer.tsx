@@ -146,7 +146,7 @@ export default function Footer() {
 
   return (
     <footer className="relative z-20 border-t border-slate-800 bg-slate-950/90">
-      <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-2.5 text-sm text-slate-500 sm:flex-row sm:gap-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-2.5 px-0 py-1 text-sm text-slate-500 sm:flex-row sm:gap-3 sm:px-4 sm:py-5 lg:px-8">
         <span>Made by</span>
 
         <div className="relative" ref={ref}>
@@ -156,19 +156,17 @@ export default function Footer() {
             aria-haspopup="menu"
             aria-expanded={open}
             aria-controls="footer-contact-menu"
-            className={`relative z-10 inline-flex min-h-11 touch-manipulation items-center gap-2 rounded-full border px-4 py-2 font-medium transition ${
-              open
+            className={`relative z-10 inline-flex min-h-11 touch-manipulation items-center gap-2 rounded-full border px-4 py-2 font-medium transition ${open
                 ? "border-indigo-500/60 bg-slate-900 text-white"
                 : "border-slate-800 bg-slate-900/70 text-slate-300 hover:border-slate-700 hover:text-white"
-            }`}
+              }`}
           >
             <User size={16} strokeWidth={1.8} />
-              Majd Maroun
+            Majd Maroun
             <ChevronUp
               size={15}
-              className={`transition-transform duration-200 ${
-                open ? "" : "rotate-180"
-              }`}
+              className={`transition-transform duration-200 ${open ? "" : "rotate-180"
+                }`}
             />
           </button>
 
