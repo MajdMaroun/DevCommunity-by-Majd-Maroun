@@ -292,7 +292,7 @@ export default function SettingsForm({ user }: Props) {
         <button
           type="submit"
           disabled={pending}
-          className="rounded-lg bg-blue-600 px-5 py-2 text-sm font-semibold text-white hover:bg-blue-500 disabled:opacity-60"
+          className="rounded-lg bg-indigo-600 px-5 py-2 text-sm font-semibold text-white hover:bg-indigo-500 disabled:opacity-60"
         >
           {pending ? "Saving..." : "Save changes"}
         </button>

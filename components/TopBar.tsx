@@ -313,6 +313,15 @@ export default function Topbar({
 
   // ---------- Search ----------
   const [search, setSearch] = useState("");
+    const [isDesktop, setIsDesktop] = useState(false);
+
+  useEffect(() => {
+    const media = window.matchMedia("(min-width: 640px)");
+    const update = () => setIsDesktop(media.matches);
+    update();
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
   // CHANGED: raw state; the visible values are derived below.
   const [rawResults, setResults] = useState<SearchResults>(emptyResults);
   const [rawSearching, setSearching] = useState(false);
@@ -529,7 +538,7 @@ export default function Topbar({
             onKeyDown={(event) => {
               if (event.key === "Escape") closeSearch();
             }}
-            placeholder="Search communities, blogs, people..."
+            placeholder={isDesktop ? "Search communities, blogs, people..." : "Search..."}
             className="w-full bg-transparent text-sm text-white outline-none placeholder:text-gray-500"
           />
         </div>

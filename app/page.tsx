@@ -141,7 +141,7 @@ const chip =
 
 function HeroVisual() {
   return (
-    <div className="relative mx-auto hidden aspect-[4/5] w-full max-w-[340px] lg:block" aria-hidden="true">
+    <div className="relative mx-auto h-[370px] w-[340px] [zoom:0.65] lg:h-auto lg:w-full lg:max-w-[340px] lg:[zoom:1] lg:aspect-[4/5]" aria-hidden="true">
       <div className="absolute -inset-4 rounded-3xl bg-indigo-500/20 blur-2xl" />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
@@ -150,20 +150,22 @@ function HeroVisual() {
         className="absolute inset-0 h-full w-full rounded-2xl border border-white/[0.08] object-cover shadow-[0_16px_40px_rgba(0,0,0,0.4)]"
       />
       {/* community card */}
-      <div className="absolute left-0 top-2 w-[78%] rounded-2xl border border-white/[0.08] bg-[#14172a]/90 p-4 shadow-[0_16px_40px_rgba(0,0,0,0.35)] backdrop-blur">
+      <div className="hero-float absolute left-0 top-2 w-[78%] rounded-2xl border border-white/[0.08] bg-[#14172a]/90 p-4 shadow-[0_16px_40px_rgba(0,0,0,0.35)] backdrop-blur">
         <div className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-500/20 text-sm font-bold text-indigo-200">
-            R
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="https://github.com/MajdMaroun.png"
+            alt=""
+            className="h-9 w-9 rounded-xl object-cover"
+          />
           <div className="min-w-0">
-            <div className="h-2.5 w-24 rounded bg-white/20" />
-            <div className="mt-1.5 h-2 w-16 rounded bg-white/10" />
+            <div className="text-xs font-semibold text-slate-100">Majd Maroun</div>
+            <div className="text-[10px] text-slate-400">@MajdMaroun</div>
           </div>
         </div>
-        <div className="mt-3 space-y-1.5">
-          <div className="h-2 w-full rounded bg-white/10" />
-          <div className="h-2 w-4/5 rounded bg-white/10" />
-        </div>
+        <p className="mt-3 text-[11px] leading-relaxed text-slate-300">
+          Just shipped a new feature on DevCommunity. Come share what you’re building! 🚀
+        </p>
         <div className="mt-3 flex gap-1.5">
           <span className="rounded-md bg-white/[0.06] px-2 py-0.5 text-[10px] text-indigo-200">
             #react
@@ -175,18 +177,29 @@ function HeroVisual() {
       </div>
 
       {/* post card */}
-      <div className="absolute bottom-3 right-0 w-[80%] rounded-2xl border border-white/[0.08] bg-[#181b30]/95 p-4 shadow-[0_16px_40px_rgba(0,0,0,0.4)] backdrop-blur">
-        <div className="mb-3 aspect-[16/7] w-full rounded-lg bg-gradient-to-br from-indigo-500/40 via-violet-500/30 to-sky-400/30" />
-        <div className="h-2.5 w-3/4 rounded bg-white/25" />
-        <div className="mt-2 h-2 w-full rounded bg-white/10" />
+      <div className="hero-float [animation-delay:-3s] absolute bottom-3 right-0 w-[80%] rounded-2xl border border-white/[0.08] bg-[#181b30]/95 p-4 shadow-[0_16px_40px_rgba(0,0,0,0.4)] backdrop-blur">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/post-cover.svg"
+          alt=""
+          className="mb-3 aspect-[16/5] w-full rounded-lg object-cover lg:aspect-[16/7]"
+        />
+        <div className="text-xs font-semibold text-slate-100">My first Next.js project is live</div>
+        <p className="mt-1 text-[11px] text-slate-400">What I learned about routing and MongoDB.</p>
         <div className="mt-3 flex items-center gap-2">
-          <span className="h-5 w-5 rounded-full bg-violet-500" />
-          <div className="h-2 w-20 rounded bg-white/15" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="https://github.com/MajdMaroun.png"
+            alt=""
+            className="h-5 w-5 rounded-full object-cover"
+          />
+          <span className="text-[10px] text-slate-300">Majd Maroun · 3 min read</span>
         </div>
       </div>
 
       {/* floating badge */}
-      <div className="absolute right-4 top-0 flex items-center gap-1.5 rounded-full border border-indigo-300/20 bg-indigo-500/20 px-3 py-1.5 text-[10px] font-semibold text-indigo-100 backdrop-blur">
+      <div className="hero-float [animation-delay:-1.5s] absolute right-4 top-0 flex items-center gap-1.5 rounded-full border border-indigo-300/20 bg-indigo-500/20 px-3 py-1.5 text-[10px] font-semibold text-indigo-100 backdrop-blur">
+        <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400 motion-reduce:animate-none" />
         <Users className="h-3 w-3" />
         Growing daily
       </div>
@@ -673,14 +686,14 @@ export default function Home() {
             <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_76%_42%,rgba(99,102,241,0.16),transparent_48%)]" />
             <div className="pointer-events-none absolute -left-24 -top-28 -z-10 h-72 w-72 rounded-full bg-violet-500/[0.06] blur-3xl" />
 
-            <div className="grid items-center gap-6 px-6 py-8 sm:px-9 sm:py-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:px-10">
+            <div className="grid items-center gap-4 px-4 py-4 sm:gap-6 sm:px-9 sm:py-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:px-10">
               <div className="max-w-2xl">
-                <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-indigo-300/15 bg-indigo-400/[0.07] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.15em] text-indigo-200">
+                <div className="mb-2 inline-flex sm:mb-5 items-center gap-2 rounded-full border border-indigo-300/15 bg-indigo-400/[0.07] px-3 py-1 text-[9px] font-semibold uppercase sm:py-1.5 sm:text-[10px] tracking-[0.15em] text-indigo-200">
                   <Sparkles className="h-3.5 w-3.5" />
                   Build · share · learn
                 </div>
 
-                <h1 className="max-w-xl text-[2.25rem] font-semibold leading-[1.08] tracking-[-0.045em] text-[#f4f5f7] sm:text-5xl">
+                <h1 className="max-w-xl text-2xl font-semibold leading-[1.08] tracking-[-0.045em] text-[#f4f5f7] sm:text-5xl">
                   Find your people.
                   <br />
                   <span className="bg-gradient-to-r from-indigo-200 via-violet-300 to-sky-200 bg-clip-text text-transparent">
@@ -688,15 +701,15 @@ export default function Home() {
                   </span>
                 </h1>
 
-                <p className="mt-5 max-w-lg text-sm leading-7 text-[#a1a4af] sm:text-[15px]">
+                <p className="mt-2 max-w-lg text-xs leading-5 sm:mt-5 sm:text-sm sm:leading-7 text-[#a1a4af] sm:text-[15px]">
                   A home for curious developers. Explore communities, trade
                   ideas, and learn from people who build what you love.
                 </p>
 
-               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+               <div className="mt-3 flex flex-col gap-2 sm:mt-8 sm:flex-row sm:items-center sm:gap-3">
   <Link
     href="/communities"
-    className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl bg-gradient-to-b from-indigo-400 to-indigo-600 px-6 py-3.5 text-sm font-semibold text-white shadow-[0_10px_30px_-6px_rgba(99,102,241,0.55),inset_0_1px_0_rgba(255,255,255,0.25)] ring-1 ring-inset ring-white/10 transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_36px_-6px_rgba(99,102,241,0.7),inset_0_1px_0_rgba(255,255,255,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f1629] active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none"
+    className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl bg-gradient-to-b from-indigo-400 to-indigo-600 px-3 py-2 text-xs sm:px-6 sm:py-3.5 sm:text-sm font-semibold text-white shadow-[0_10px_30px_-6px_rgba(99,102,241,0.55),inset_0_1px_0_rgba(255,255,255,0.25)] ring-1 ring-inset ring-white/10 transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_36px_-6px_rgba(99,102,241,0.7),inset_0_1px_0_rgba(255,255,255,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f1629] active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none"
   >
     {/* shine sweep on hover */}
     <span
@@ -709,15 +722,15 @@ export default function Home() {
 
   <Link
     href="/create"
-    className="group inline-flex items-center justify-center gap-2 rounded-xl border border-white/[0.12] bg-white/[0.04] px-6 py-3.5 text-sm font-semibold text-slate-100 backdrop-blur transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300/30 hover:bg-white/[0.08] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/60 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f1629] active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none"
+    className="group inline-flex items-center justify-center gap-2 rounded-xl border border-white/[0.12] bg-white/[0.04] px-3 py-2 text-xs sm:px-6 sm:py-3.5 sm:text-sm font-semibold text-slate-100 backdrop-blur transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300/30 hover:bg-white/[0.08] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300/60 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f1629] active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none"
   >
     <Pencil className="h-4 w-4 text-indigo-300 transition-transform duration-200 group-hover:-rotate-12 group-hover:scale-110 motion-reduce:transform-none" />
     Write a post
   </Link>
 </div>
 
-               <div className="mt-7 flex items-center gap-3 text-xs text-[#9296a3]">
- <div className="mt-7 flex items-center gap-3 text-xs text-[#9296a3]">
+               <div className="mt-3 flex items-center gap-3 sm:mt-7 text-xs text-[#9296a3]">
+ <div className="mt-3 flex items-center gap-3 sm:mt-7 text-xs text-[#9296a3]">
   <HeroMembers />
   <span>A community shaped by developers, for developers.</span>
 </div>

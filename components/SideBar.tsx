@@ -103,7 +103,7 @@ function SidebarNavigation() {
           </p>
           <Link
             href="/create"
-            className="mt-3 inline-flex items-center justify-center rounded-lg bg-indigo-500 px-3 py-2 text-xs font-medium text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-indigo-400 hover:shadow-lg hover:shadow-indigo-500/30 active:translate-y-0 active:scale-95 motion-reduce:transform-none"
+            className="mt-3 inline-flex items-center justify-center rounded-lg bg-indigo-600 px-3 py-2 text-xs font-medium text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-indigo-500 hover:shadow-lg hover:shadow-indigo-500/30 active:translate-y-0 active:scale-95 motion-reduce:transform-none"
           >
             Create Post
           </Link>
