@@ -726,7 +726,7 @@ export default function Topbar({
                   <button
                     type="button"
                     onClick={() => signIn()}
-                    className="mt-4 rounded-lg bg-indigo-500 px-4 py-2 text-xs font-semibold text-white transition hover:bg-indigo-400"
+                    className="mt-4 rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-indigo-500"
                   >
                     Sign in
                   </button>
@@ -835,7 +835,7 @@ export default function Topbar({
           <button
             type="button"
             onClick={() => signIn()}
-            className="rounded-xl bg-indigo-500 px-4 py-2 text-sm font-medium text-white transition hover:bg-indigo-400"
+            className="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-indigo-500"
           >
             Sign in
           </button>
