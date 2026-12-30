@@ -217,6 +217,9 @@ export default function LoginPage() {
                     {showPassword ? <EyeOff size={16} /> : <Eye size={16} />}
                   </button>
                 </div>
+                <a href="/forgot-password" className="mt-2 block text-right text-xs text-indigo-400 hover:underline">
+                  Forgot password?
+                </a>
               </div>
 
               {error && (
@@ -228,7 +231,7 @@ export default function LoginPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="flex w-full items-center justify-center gap-2 rounded-lg bg-indigo-600 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/20 transition-all duration-200 hover:-translate-y-0.5 hover:bg-indigo-500 hover:shadow-xl hover:shadow-indigo-500/40 active:translate-y-0 active:scale-[0.98] disabled:opacity-50 disabled:hover:translate-y-0 motion-reduce:transform-none"
+                className="flex w-full items-center justify-center gap-2 rounded-lg bg-indigo-500 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/20 transition-all duration-200 hover:-translate-y-0.5 hover:bg-indigo-400 hover:shadow-xl hover:shadow-indigo-500/40 active:translate-y-0 active:scale-[0.98] disabled:opacity-50 disabled:hover:translate-y-0 motion-reduce:transform-none"
               >
                 {loading && <Loader2 size={16} className="animate-spin" />}
                 {loading ? "Logging in..." : "Log in"}
